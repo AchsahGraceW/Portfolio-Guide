@@ -214,7 +214,6 @@ Copy the starter code below into each file, then save with `Ctrl + S` (Windows/L
 ### `style.css`
 
 ```css
-/* 
 * {
     margin: 0;
     padding: 0;
@@ -385,7 +384,6 @@ footer {
         grid-template-columns: 1fr;
     }
 }
- */
 ```
 
 ### `script.js`
