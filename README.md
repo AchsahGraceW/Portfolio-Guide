@@ -123,7 +123,6 @@ Copy the starter code below into each file, then save with `Ctrl + S` (Windows/L
 ### `index.html`
 
 ```html
-<!-- 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -210,7 +209,6 @@ Copy the starter code below into each file, then save with `Ctrl + S` (Windows/L
     <script src="script.js"></script>
 </body>
 </html>
- -->
 ```
 
 ### `style.css`
