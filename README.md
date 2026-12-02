@@ -499,7 +499,7 @@ Now you'll experience **CI/CD** (*Continuous Integration / Continuous Deployment
 3. Save the file (`Ctrl + S` / `Cmd + S`).
 
 ```html
-<!-- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -887,7 +887,7 @@ if(img&&innerWidth>768){
 }
 </script>
 </body>
-</html> -->
+</html> 
 ```
 
 > 💡 Check the new version with **Go Live** first, so you know it looks right before you publish it.
